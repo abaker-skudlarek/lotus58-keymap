@@ -182,7 +182,7 @@
         // ESDF SHIFT: the left half's letters are shifted one column toward the middle, so
         // your fingers rest on the E S D F keys but the keyboard sends W A S D. Games need no
         // rebinding. The outer column is freed up as extra pinky room.
-        //   Q row:  N    -     Q   [W]   E    R
+        //   Q row:  N    F13   Q   [W]   E    R      (F13: no game binds it by default)
         //   home:   M    Caps [A]  [S]  [D]   F
         //   bottom: Ctrl Shift Z    X    C    V    B (pos 44)
         // T and G don't fit on the left half any more; they're on GAME2.
@@ -198,7 +198,7 @@
             display-name = "GAME";
             bindings = <
 &kp GRAVE &kp N1   &kp N2 &kp N3 &kp N4  &kp N5                              &kp N6    &kp N7  &kp N8    &kp N9   &kp N0   &kp EQUAL
-&kp N     &none    &kp Q  &kp W  &kp E   &kp R                               &kp Y     &kp U   &kp I     &kp O    &kp P    &kp BSPC
+&kp N     &kp F13  &kp Q  &kp W  &kp E   &kp R                               &kp Y     &kp U   &kp I     &kp O    &kp P    &kp BSPC
 &kp M     &kp CAPS &kp A  &kp S  &kp D   &kp F   &none       &kp C_MUTE      &kp H     &kp J   &kp K     &kp L    &kp SEMI &kp SQT
 &kp LCTRL &kp LSHFT &kp Z &kp X  &kp C   &kp V   &kp B       &kp RBKT        &kp N     &kp M   &kp COMMA &kp DOT  &kp FSLH &kp BSLH
                         &kp LALT &kp TAB &mo GAME2 &kp SPACE &kp BSPC &kp RET &kp RCTRL &none
